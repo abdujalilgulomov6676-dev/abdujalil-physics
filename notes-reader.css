@@ -1,0 +1,70 @@
+.notes-reader-controls{display:flex;flex-wrap:wrap;gap:8px;position:sticky;top:calc(var(--site-header-height,95px) + 4px);z-index:12;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 0;margin:18px 0 24px}
+.notes-reader-controls button{min-height:44px;padding:9px 13px;border:1px solid var(--line);border-radius:5px;background:var(--bg);font-size:.95rem;color:var(--muted)}.notes-reader-controls button[aria-pressed=true]{color:var(--accent);border-color:var(--accent);background:var(--paper);font-weight:600}.notes-reader-controls button:hover{border-color:var(--accent)}
+#notes-content [data-note-panel][hidden]{display:none!important}
+.notes-math{display:block;overflow-x:auto;max-width:100%;padding:15px 2px;scrollbar-width:thin;font-size:1.4rem;color:var(--accent);overscroll-behavior-x:contain}.notes-math math{font-family:'Cambria Math','STIX Two Math',math;font-size:1.4rem;line-height:1.6;display:block;text-align:left;margin:0}.notes-math .katex{display:block}.notes-math:focus-visible{outline:3px solid var(--accent);outline-offset:4px}.notes-equation p{margin-top:12px;line-height:1.8;color:var(--muted)}
+.graphing-page{max-width:1480px}.graphing-page h1{max-width:1000px}.graphing-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin:24px 0}.desmos-stage{width:100%;height:76vh;min-height:480px;border:1px solid var(--line);border-radius:8px;overflow:hidden;margin:24px 0 45px}.desmos-stage[hidden]{display:none}.desmos-stage iframe{display:block;width:100%;height:100%;border:0}.graphing-preset-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.graphing-preset-grid article{padding:24px;border:1px solid var(--line);border-radius:8px;min-width:0}.graphing-preset-grid h3{font-size:1.4rem}.graphing-preset-grid code{display:block;padding:12px;background:var(--paper);color:var(--accent);font-size:1.15rem;overflow-wrap:anywhere}.graphing-preset-grid p{font-size:1rem;color:var(--muted);line-height:1.7}.graphing-preset-grid button{padding:9px 12px;min-height:44px;background:var(--bg);color:var(--accent);border:1px solid var(--accent);border-radius:5px}.graphing-preset-grid a{display:block;margin-top:15px;text-decoration:underline;color:var(--accent)}.graphing-expressions{margin-top:45px}.graphing-page .page-lead{margin-bottom:20px}
+@media(max-width:1000px){.graphing-preset-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.notes-reader-controls{top:calc(var(--site-header-height,78px) + 2px);gap:6px;padding:8px 0}.notes-reader-controls button{padding:8px 10px;font-size:.9rem}.notes-math,.notes-math math{font-size:1.25rem}.graphing-preset-grid{grid-template-columns:1fr}.graphing-actions{align-items:stretch}.graphing-actions .button{width:100%}.desmos-stage{height:70vh;min-height:430px}.graphing-page h1{font-size:2.8rem}}
+#function-plotter { align-items: center; }
+#function-expression { min-width: 0; flex: 1 1 12rem; font: inherit; padding: .6rem .8rem; }
+#function-graph { display: block; width: 100%; max-width: 45rem; height: auto; margin-bottom: 1.5rem; border: 1px solid #d5dce5; border-radius: .5rem; }
+.viewer-toggle { align-self: start; margin: .5rem 0; }
+.viewer-toggle .viewer-collapse,
+.viewer-toggle[aria-pressed="true"] .viewer-expand { display: none; }
+.viewer-toggle[aria-pressed="true"] .viewer-collapse { display: inline; }
+body.viewer-overlay-open { overflow: hidden; }
+.embedded-viewer:fullscreen,
+.embedded-viewer.viewer-expanded {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  background: Canvas;
+  padding: 0 .5rem .5rem;
+}
+.embedded-viewer.viewer-expanded { position: fixed; inset: 0; z-index: 10000; }
+.embedded-viewer:fullscreen > div,
+.embedded-viewer.viewer-expanded > div {
+  flex: 1;
+  min-height: 0;
+  height: auto;
+  margin: 0;
+}
+.embedded-viewer:fullscreen iframe,
+.embedded-viewer.viewer-expanded iframe { width: 100%; height: 100%; min-height: 0; }
+#assistant-message { width: min(100%, 44rem); font: inherit; }
+.assistant-message-body { display: block; white-space: pre-wrap; overflow-wrap: anywhere; }
+.assistant-widget {
+  position: fixed; z-index: 1000; inset: auto max(1rem, env(safe-area-inset-right)) max(1rem, env(safe-area-inset-bottom)) auto;
+  display: grid; justify-items: end; gap: .75rem; width: min(25rem, calc(100vw - 2rem));
+  pointer-events: none;
+}
+.assistant-panel, #assistant-launch { pointer-events: auto; }
+.assistant-panel {
+  display: flex; flex-direction: column; width: 100%; max-height: min(38rem, calc(100dvh - 6rem));
+  overflow: auto; color: CanvasText; background: Canvas; border: 1px solid var(--line);
+  border-radius: 1.1rem; box-shadow: 0 12px 38px #20103840;
+}
+.assistant-panel[hidden] { display: none; }
+.assistant-heading {
+  display: flex; justify-content: space-between; align-items: center; gap: .5rem;
+  padding: .75rem 1rem; background: #493184; color: white;
+}
+.assistant-heading h2 { font: 700 1rem/1.4 system-ui, sans-serif; color: inherit; margin: 0; }
+#assistant-close { border: 0; background: transparent; color: white; font-size: 1.5rem; width: 2.25rem; cursor: pointer; }
+#assistant-launch {
+  border: 0; border-radius: 2rem; background: #493184; color: white; padding: .8rem 1.1rem;
+  font: 700 1rem/1.4 system-ui, sans-serif; cursor: pointer; box-shadow: 0 5px 18px #20103840;
+}
+#assistant-launch span { margin-inline-end: .35rem; }
+#assistant-replies { min-height: 4rem; overflow: auto; padding: 0 1rem; }
+#assistant-replies p { margin: .75rem 0; background: #8359c21c; padding: .6rem .75rem; border-radius: .65rem; }
+#assistant-form { display: grid; flex-shrink: 0; gap: .4rem; padding: .75rem 1rem 1rem; border-top: 1px solid var(--line); }
+#assistant-form input, #assistant-message { width: 100%; font: inherit; padding: .4rem .55rem; }
+#assistant-status { margin: 0; }
+#assistant-status:empty { display: none; }
+.assistant-actions { display: flex; justify-content: end; flex-wrap: wrap; gap: .45rem; }
+#assistant-form[hidden], #assistant-sign-in[hidden] { display: none; }
+#assistant-sign-in, #assistant-status:not(:empty) { margin: .6rem 1rem; }
+#assistant-sign-in { align-self: start; }

@@ -1,0 +1,6 @@
+export const NOTE_PLOT_LAYOUT={width:680,height:420,left:88,right:28,top:34,bottom:84};
+export function plotPosition(plot,x,y){const s=NOTE_PLOT_LAYOUT;return [s.left+(x-plot.x.min)/(plot.x.max-plot.x.min)*(s.width-s.left-s.right),s.top+(plot.y.max-y)/(plot.y.max-plot.y.min)*(s.height-s.top-s.bottom)]}
+export function plotLinePath(plot,points){return points.map(([x,y],i)=>{const [px,py]=plotPosition(plot,x,y);return (i?'L':'M')+px.toFixed(2)+','+py.toFixed(2)}).join(' ')}
+export function plotAreaPath(plot,series){if(series.areaTo===undefined)return '';const first=series.points[0],last=series.points.at(-1),a=plotPosition(plot,first[0],series.areaTo),b=plotPosition(plot,last[0],series.areaTo);return plotLinePath(plot,series.points)+' L'+b[0].toFixed(2)+','+b[1].toFixed(2)+' L'+a[0].toFixed(2)+','+a[1].toFixed(2)+' Z'}
+export function plotSampleRows(plot){const rows=[];for(const series of plot.series){const indices=[...new Set([0,.25,.5,.75,1].map(f=>Math.round(f*(series.points.length-1))))];for(const i of indices)rows.push({series:series.label,x:series.points[i][0],y:series.points[i][1]})}return rows}
+export function plotValue(value){return Number.isInteger(value)?String(value):Number(value.toPrecision(4)).toString()}

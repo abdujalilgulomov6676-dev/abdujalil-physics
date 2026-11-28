@@ -1,0 +1,142 @@
+[
+  {
+    "slug": "wave-on-a-string",
+    "title": "Wave on a String",
+    "uz": "Ipdagi to‘lqin",
+    "category": "waves",
+    "symbol": "≋",
+    "prompt": "Change amplitude and frequency. What happens to the wave?",
+    "promptUz": "Amplituda va chastotani o‘zgartiring. To‘lqin qanday o‘zgaradi?",
+    "url": "https://phet.colorado.edu/sims/html/wave-on-a-string/latest/wave-on-a-string_en.html"
+  },
+  {
+    "slug": "forces-and-motion-basics",
+    "title": "Forces and Motion: Basics",
+    "uz": "Kuchlar va harakat: asoslar",
+    "category": "mechanics",
+    "symbol": "F",
+    "prompt": "Compare balanced and unbalanced forces.",
+    "promptUz": "Muvozanatlashgan va muvozanatlashmagan kuchlarni taqqoslang.",
+    "url": "https://phet.colorado.edu/sims/html/forces-and-motion-basics/latest/forces-and-motion-basics_en.html"
+  },
+  {
+    "slug": "projectile-motion",
+    "title": "Projectile Motion",
+    "uz": "Burchak ostida otilgan jism",
+    "category": "mechanics",
+    "symbol": "∩",
+    "prompt": "Explore how launch angle affects the trajectory.",
+    "promptUz": "Otilish burchagi trayektoriyaga qanday ta’sir qilishini tekshiring.",
+    "url": "https://phet.colorado.edu/sims/html/projectile-motion/latest/projectile-motion_en.html"
+  },
+  {
+    "slug": "energy-skate-park",
+    "title": "Energy Skate Park",
+    "uz": "Energiya va skeyt parki",
+    "category": "mechanics",
+    "symbol": "E",
+    "prompt": "Follow the transfer between kinetic and potential energy.",
+    "promptUz": "Kinetik va potensial energiya orasidagi almashuvni kuzating.",
+    "url": "https://phet.colorado.edu/sims/html/energy-skate-park/latest/energy-skate-park_en.html"
+  },
+  {
+    "slug": "hookes-law",
+    "title": "Hooke’s Law",
+    "uz": "Guk qonuni",
+    "category": "mechanics",
+    "symbol": "k",
+    "prompt": "Compare force, extension, and spring stiffness.",
+    "promptUz": "Kuch, cho‘zilish va prujina bikrligini taqqoslang.",
+    "url": "https://phet.colorado.edu/sims/html/hookes-law/latest/hookes-law_en.html"
+  },
+  {
+    "slug": "pendulum-lab",
+    "title": "Pendulum Lab",
+    "uz": "Mayatnik laboratoriyasi",
+    "category": "mechanics",
+    "symbol": "T",
+    "prompt": "Investigate which variables change a pendulum’s period.",
+    "promptUz": "Mayatnik davriga qaysi kattaliklar ta’sir qilishini tekshiring.",
+    "url": "https://phet.colorado.edu/sims/html/pendulum-lab/latest/pendulum-lab_en.html"
+  },
+  {
+    "slug": "gravity-force-lab",
+    "title": "Gravity Force Lab",
+    "uz": "Gravitatsion kuch laboratoriyasi",
+    "category": "mechanics",
+    "symbol": "G",
+    "prompt": "Change mass and separation to explore gravitational force.",
+    "promptUz": "Massa va masofani o‘zgartirib, gravitatsion kuchni tekshiring.",
+    "url": "https://phet.colorado.edu/sims/html/gravity-force-lab/latest/gravity-force-lab_en.html"
+  },
+  {
+    "slug": "masses-and-springs",
+    "title": "Masses and Springs",
+    "uz": "Yuklar va prujinalar",
+    "category": "mechanics",
+    "symbol": "↕",
+    "prompt": "Explore equilibrium and oscillation in a spring system.",
+    "promptUz": "Prujinali tizimda muvozanat va tebranishni kuzating.",
+    "url": "https://phet.colorado.edu/sims/html/masses-and-springs/latest/masses-and-springs_en.html"
+  },
+  {
+    "slug": "wave-interference",
+    "title": "Wave Interference",
+    "uz": "To‘lqinlar interferensiyasi",
+    "category": "waves",
+    "symbol": "≈",
+    "prompt": "Compare the patterns formed by overlapping waves.",
+    "promptUz": "Ustma-ust tushgan to‘lqinlar hosil qiladigan manzaralarni taqqoslang.",
+    "url": "https://phet.colorado.edu/sims/html/wave-interference/latest/wave-interference_en.html"
+  },
+  {
+    "slug": "geometric-optics",
+    "title": "Geometric Optics",
+    "uz": "Geometrik optika",
+    "category": "optics",
+    "symbol": "◇",
+    "prompt": "Explore how lenses and mirrors form images.",
+    "promptUz": "Linza va ko‘zgular qanday tasvir hosil qilishini tekshiring.",
+    "url": "https://phet.colorado.edu/sims/html/geometric-optics/latest/geometric-optics_en.html"
+  },
+  {
+    "slug": "circuit-construction-kit-dc",
+    "title": "Circuit Construction Kit: DC",
+    "uz": "O‘zgarmas tok zanjirini tuzish",
+    "category": "electricity",
+    "symbol": "Ω",
+    "prompt": "Build circuits and investigate current and potential difference.",
+    "promptUz": "Elektr zanjirlarini tuzing, tok va kuchlanishni tekshiring.",
+    "url": "https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc_en.html"
+  },
+  {
+    "slug": "coulombs-law",
+    "title": "Coulomb’s Law",
+    "uz": "Kulon qonuni",
+    "category": "electricity",
+    "symbol": "q",
+    "prompt": "Investigate how charge and distance affect electric force.",
+    "promptUz": "Zaryad va masofa elektr kuchiga qanday ta’sir qilishini tekshiring.",
+    "url": "https://phet.colorado.edu/sims/html/coulombs-law/latest/coulombs-law_en.html"
+  },
+  {
+    "slug": "capacitor-lab-basics",
+    "title": "Capacitor Lab: Basics",
+    "uz": "Kondensator laboratoriyasi",
+    "category": "electricity",
+    "symbol": "C",
+    "prompt": "Explore capacitance, potential difference, and stored energy.",
+    "promptUz": "Sig‘im, kuchlanish va to‘plangan energiyani o‘rganing.",
+    "url": "https://phet.colorado.edu/sims/html/capacitor-lab-basics/latest/capacitor-lab-basics_en.html"
+  },
+  {
+    "slug": "gas-properties",
+    "title": "Gas Properties",
+    "uz": "Gaz xossalari",
+    "category": "thermal",
+    "symbol": "pV",
+    "prompt": "Investigate relationships between gas pressure, volume, and temperature.",
+    "promptUz": "Gaz bosimi, hajmi va harorati orasidagi bog‘lanishni tekshiring.",
+    "url": "https://phet.colorado.edu/sims/html/gas-properties/latest/gas-properties_en.html"
+  }
+]
